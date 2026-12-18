@@ -1,7 +1,3 @@
-# js-gemini_Ctrl_enter
-GeminiでCtrl + enter　で送信にする。enterだけなら改行。自前ローカル。
-
-
 # Gemini Enter Newline
 
 Gemini（`gemini.google.com`）の入力欄で、`Enter` を改行、`Ctrl+Enter` を送信に入れ替える最小構成の Chrome 拡張機能。
